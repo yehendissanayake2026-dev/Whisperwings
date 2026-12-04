@@ -1,0 +1,6 @@
+{
+  "name": "Verdantia: Echoes of the Suncrest",
+  "description": "A 3D action-adventure quest inspired by classic Zelda overworlds, sword-and-shield combat, shrine puzzles, and guardian boss battles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
